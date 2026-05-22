@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>É da Amazônia | Nutrição de Alta Performance</title>
+    <style>
+        /* Reset de Estilos */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #0B1C15; /* Verde-escuro fosco */
+            color: #FFFFFF;
+            line-height: 1.6;
+        }
+
+        /* Container Principal */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Cabeçalho / Navbar */
+        header {
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            padding: 20px 0;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #D4AF37; /* Dourado */
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .tag-inovativa {
+            background-color: rgba(212, 175, 55, 0.1);
+            border: 1px solid #D4AF37;
+            color: #D4AF37;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 12px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        /* Seção Hero (Destaque Principal) */
+        .hero {
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            color: #FFFFFF;
+        }
+
+        .hero h1 span {
+            color: #D4AF37;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #A0AEC0;
+            max-width: 700px;
+            margin: 0 auto 40px auto;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            background-color: #D4AF37;
+            color: #0B1C15;
+            padding: 15px 35px;
+            border-radius: 5px;
+            font-weight: bold;
+            text-decoration: none;
+            font-size: 16px;
+            transition: background 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: #F3CD5F;
+        }
+
+        /* Grid de Diferenciais e Tecnologia */
+        .features {
+            background-color: rgba(255, 255, 255, 0.03);
+            padding: 60px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 40px;
+            color: #D4AF37;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background-color: rgba(11, 28, 21, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(212, 175, 55, 0.3);
+        }
+
+        .card h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: #FFFFFF;
+        }
+
+        .card p {
+            font-size: 15px;
+            color: #A0AEC0;
+        }
+
+        /* Seção Portfólio de Produtos */
+        .products {
+            padding: 60px 0;
+        }
+
+        .product-box {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, rgba(11, 28, 21, 1) 100%);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            border-radius: 8px;
+            padding: 40px;
+            margin-bottom: 30px;
+        }
+
+        .product-box h3 {
+            font-size: 24px;
+            color: #D4AF37;
+            margin-bottom: 10px;
+        }
+
+        .product-box h4 {
+            font-size: 14px;
+            text-transform: uppercase;
+            color: #A0AEC0;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+
+        /* Rodapé / Footer */
+        footer {
+            padding: 40px 0;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            font-size: 14px;
+            color: #718096;
+        }
+
+        footer p a {
+            color: #D4AF37;
+            text-decoration: none;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 32px; }
+            .hero p { font-size: 16px; }
+            .product-box { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Nav -->
+    <header>
+        <div class="container nav-container">
+            <div class="logo">É da Amazônia</div>
+            <div class="tag-inovativa">InovAtiva 2026</div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Biotecnologia e Bioeconomia unidas na <span>Nutrição de Alta Performance</span></h1>
+            <p>Transformamos a potência dos ativos amazônicos e PANCs em soluções nutricionais funcionais e clinicamente validadas através de processos industriais patenteados.</p>
+            <a href="mailto:contato@edamazonia.com.br" class="btn-primary">Entrar em Contato</a>
+        </div>
+    </section>
+
+    <!-- Features / Tecnologia Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Engenharia e Defendibilidade</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Estabilização Reológica</h3>
+                    <p>Controle automatizado de umidade crítica na esteira de extrusão por sensores IoT, eliminando o refugo industrial por erro de textura de cariru e açaí.</p>
+                </div>
+                <div class="card">
+                    <h3>Nanoencapsulamento Térmico</h3>
+                    <p>Tecnologia proprietária de proteção molecular que blinda ativos sensíveis e cafeína a estresses térmicos de até 140°C com liberação prolongada (time-release).</p>
+                </div>
+                <div class="card">
+                    <h3>Impacto e Rastreabilidade</h3>
+                    <p>Cadeia de suprimentos estruturada via Blockchain e Fair Trade. Compra 100% direta de cooperativas da agricultura familiar para a valorização territorial.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produtos Section -->
+    <section class="products">
+        <div class="container">
+            <h2 class="section-title">Portfólio Estratégico</h2>
+            
+            <div class="product-box">
+                <h3>Fórmula Performance</h3>
+                <h4>Foco em Atletas e Produtividade Cognitiva</h4>
+                <p>Combina a matriz proteica vegetal nativa aos bioativos energéticos estáveis. Fornece foco mental linear por até 6 horas através da cafeína nanoencapsulada, sem picos de ansiedade ou colapsos energéticos.</p>
+            </div>
+
+            <div class="product-box">
+                <h3>Fórmula Clínica & Longevidade</h3>
+                <h4>Foco na Terceira Idade e Manutenção Muscular</h4>
+                <p>Isenta de estimulantes, desenvolvida especificamente para a prevenção e combate clínico à sarcopenia. Oferece na proteína isolada de cariru um perfil de aminoácidos de altíssimo valor biológico e fácil digestibilidade.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 É da Amazônia. Todos os direitos reservados.</p>
+            <p>Contato: <a href="mailto:contato@edamazonia.com.br">contato@edamazonia.com.br</a> | Belém - Pará</p>
+        </div>
+    </footer>
+
+</body>
+</html>
